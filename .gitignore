@@ -1,0 +1,37 @@
+# ─── Segredos (NUNCA commitar) ──────────────────────────────────────────────
+.env
+.env.local
+**/.env
+**/.env.local
+*.key
+*.pem
+
+# ─── Dependências / build ───────────────────────────────────────────────────
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+
+# ─── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ─── Dados locais (não versionar bases/documentos) ──────────────────────────
+ATUALIZACOES/CRI_CRA_DEBENTURES/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Git aninhado neutralizado ──────────────────────────────────────────────
+FRONT-END/.git_bak_frontend/
+
+# ─── Logs / temporários / SO ────────────────────────────────────────────────
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
